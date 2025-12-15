@@ -91,3 +91,21 @@ it’s about **building confidence in software before it reaches users**.
 ---
 
 📌 *This portfolio reflects my practical QA approach, documentation standards, and collaboration style.*
+
+
+---
+
+## 📁 QA Work Repositories
+
+### 🔹 QA Templates
+Reusable manual QA templates used across projects.
+👉 https://github.com/hassandaniyal88/qa-templates
+
+### 🔹 Web Application Testing – Case Study
+Manual testing case study with test cases, bug reports, and scenarios.
+👉 https://github.com/hassandaniyal88/web-app-testing
+
+### 🔹 UI / UX Testing Checklist
+Standard UI/UX validation checklist for web applications.
+👉 https://github.com/hassandaniyal88/ui-ux-testing-checklist
+
