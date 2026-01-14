@@ -109,3 +109,6 @@ Manual testing case study with test cases, bug reports, and scenarios.
 Standard UI/UX validation checklist for web applications.
 👉 https://github.com/hassandaniyal88/ui-ux-testing-checklist
 
+### 🔹 Manual QA Case Study – Multi-Role Reporting Platform
+Structured QA case study demonstrating functional testing, defect analysis, and release readiness.
+👉 https://github.com/hassandaniyal88/manual-qa-case-study-reporting-platform
